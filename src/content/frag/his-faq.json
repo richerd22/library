@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is library music?",
+  "a": "Music written and recorded in advance and licensed to film, TV, radio, ads and games, instead of being composed to order or sold to the public. It is also called production music or stock music.",
+  "section": "basics"
+ },
+ {
+  "q": "Why were library records never sold in shops?",
+  "a": "They were catalogs for the trade: libraries pressed small runs and sent them to filmmakers and broadcasters to preview, then licensed the tracks they chose.",
+  "section": "basics"
+ },
+ {
+  "q": "What is a needle drop?",
+  "a": "A fee paid each time a piece of recorded library music is used, named after putting a phonograph needle on a record.",
+  "section": "basics"
+ },
+ {
+  "q": "When was De Wolfe Music founded?",
+  "a": "In 1909 in London, as a sheet-music library for silent films. It began making recordings in 1927.",
+  "section": "history"
+ },
+ {
+  "q": "What does KPM stand for?",
+  "a": "Keith Prowse Maurice. Sound On Sound dated the merger of the Keith Prowse and Peter Maurice publishing companies to 1959; LBB and Struck give 1960. The library itself started in 1956 and EMI bought the group in 1969.",
+  "section": "history"
+ },
+ {
+  "q": "Why was British library music recorded in Germany?",
+  "a": "The Musicians' Union barred members from recording for libraries, formally from 1965 until July 1978, so publishers cut sessions in Germany, Belgium and the Netherlands.",
+  "section": "history"
+ },
+ {
+  "q": "What was needle time?",
+  "a": "A limit on how much recorded music UK radio could broadcast, in force from the mid-1930s until a 1988 report recommended ending it.",
+  "section": "history"
+ },
+ {
+  "q": "When did library music move to CD?",
+  "a": "In the mid-1980s. Sound On Sound reported KPM's Surprise Surprise (November 1984) as the first CD from a music library; De Wolfe says its six-CD series of 1985 was the first digital production music library.",
+  "section": "history"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is the Monday Night Football theme?",
+  "a": "It is Heavy Action, a KPM library cue by the British composer Johnny Pearson, now in the APM catalog. Sources give 1971, 1975 and 1989 for when ABC started using it.",
+  "section": "screen"
+ },
+ {
+  "q": "Was SpongeBob's music library music?",
+  "a": "Much of it was. The show uses the APM and Paramount libraries, and Sweet Victory from Band Geeks came off a Bruton/APM album called American Games.",
+  "section": "screen"
+ },
+ {
+  "q": "Where did the Night of the Living Dead music come from?",
+  "a": "George Romero, with no money for a composer, used cues from the Capitol Hi-Q production library, auditioned with Karl Hardman from his company's library records.",
+  "section": "screen"
+ },
+ {
+  "q": "What music played on the BBC test card?",
+  "a": "Mostly library music from publishers such as KPM and Bruton that was not sold in UK shops.",
+  "section": "screen"
+ },
+ {
+  "q": "Why was British library music recorded in Germany?",
+  "a": "The Musicians' Union banned members from recording library music from 1965 to 1978, so libraries recorded in Munich, Stuttgart, Paris, Amsterdam and Brussels.",
+  "section": "sessions"
+ },
+ {
+  "q": "How many tracks did a library session record?",
+  "a": "About six tracks in a session of roughly three and a half hours, sight-read by session players.",
+  "section": "sessions"
+ },
+ {
+  "q": "What is an underscore in library music?",
+  "a": "A thinned-down version of a cue, often without the melody, made to sit under dialogue.",
+  "section": "sessions"
+ },
+ {
+  "q": "Is the Monty Python theme library music?",
+  "a": "No, Liberty Bell is a Sousa march, but much of the show's other music came from the De Wolfe library.",
+  "section": "screen"
+ }
+]

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How the money works | The Library</title><meta name="description" content="A production library owns both the composition and the recording, so one deal clears both the sync and the master, and that convenience is the product. Users pay a sync fee per use (the needle drop) or an annual blanket fee. Broadcasters then pay rights societies, and cue sheets decide which compose"><link rel="canonical" href="https://library.cold.fyi/money/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ebe3cf"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="How the money works | The Library"><meta property="og:description" content="A production library owns both the composition and the recording, so one deal clears both the sync and the master, and that convenience is the product. Users pay a sync fee per use (the needle drop) or an annual blanket fee. Broadcasters then pay rights societies, and cue sheets decide which compose"><meta property="og:url" content="https://library.cold.fyi/money/">
+<meta property="og:image" content="https://library.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/familjen-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('library-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How the money works", "description": "A production library owns both the composition and the recording, so one deal clears both the sync and the master, and that convenience is the product. Users pay a sync fee per use (the needle drop) or an annual blanket fee. Broadcasters then pay rights societies, and cue sheets decide which compose", "url": "https://library.cold.fyi/money/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://library.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Library: how production music works", "url": "https://library.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Library", "item": "https://library.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "How the money works", "item": "https://library.cold.fyi/money/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a needle drop fee?", "acceptedAnswer": {"@type": "Answer", "text": "A one-off sync fee to use one library track in one production. The price depends on the length of the cue, the kind of production and where it will be shown."}}, {"@type": "Question", "name": "How much does it cost to license production music in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "MCPS publishes the rates. On the 2025 card a worldwide online production paid £70 per 30 seconds, and a UK TV ad paid £1,750 per 30 seconds."}}, {"@type": "Question", "name": "What is a cue sheet?", "acceptedAnswer": {"@type": "Answer", "text": "The official log of every piece of music in a film, show or game, filed by the production company. Rights societies use it to pay composers and publishers."}}, {"@type": "Question", "name": "Do production music composers get royalties?", "acceptedAnswer": {"@type": "Answer", "text": "In the traditional model, yes: they usually get half of performance royalties and often half of sync fees. Buyout and direct-license services pay a flat fee instead, sometimes with a streaming share."}}, {"@type": "Question", "name": "Why did my licensed track get a Content ID claim?", "acceptedAnswer": {"@type": "Answer", "text": "Content ID matches audio, not licenses, so a track registered by its owner or registered by mistake can trigger a claim. Claims are not strikes and can be disputed if you hold the rights."}}]}</script><style>@font-face{font-family:'Familjen Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/familjen-grotesk-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Familjen Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/familjen-grotesk-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Library: a production music LP sleeve - cream board, a burnt-orange catalog band, mustard label, grotesk type and mono track notes. The hub's instrument is the sleeve itself: six original cues and a loopable break. */
+:root{
+  color-scheme:light;
+  --bg:#ebe3cf; --paper:#f6f0e1; --paper2:#ddd2b8; --ink:#1d1b16; --muted:#5b5446; --line:rgba(29,27,22,.16); --beam:#c2410c; --beam-ink:#fff5e6; --red:#c2410c; --blue:#3f6b4e; --link:#a2370a; --hl:#f6d9a0; --glow:rgba(0,0,0,0); --case:#1d1b16; --case2:#2b2821; --etch:#d8ccaf; --gold:#d9a520;
+  --f-display:"Familjen Grotesk","Helvetica Neue","Arial Narrow",Arial,sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#14130f; --paper:#1d1b16; --paper2:#28251e; --ink:#efe7d4; --muted:#ab9f86; --line:rgba(239,231,212,.13); --beam:#f0803c; --beam-ink:#1a0f06; --red:#f0803c; --blue:#9cc4a6; --link:#f59a5c; --hl:#3e2a12; --glow:rgba(0,0,0,0); --case:#0b0a08; --case2:#1a1813; --etch:#c4b693; --gold:#e3b43a}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#14130f; --paper:#1d1b16; --paper2:#28251e; --ink:#efe7d4; --muted:#ab9f86; --line:rgba(239,231,212,.13); --beam:#f0803c; --beam-ink:#1a0f06; --red:#f0803c; --blue:#9cc4a6; --link:#f59a5c; --hl:#3e2a12; --glow:rgba(0,0,0,0); --case:#0b0a08; --case2:#1a1813; --etch:#c4b693; --gold:#e3b43a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:700 clamp(3.4rem,11vw,7.8rem)/.86 var(--f-display);letter-spacing:-.05em;text-transform:none;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.lp{max-width:31rem;width:100%;margin:0 auto;position:relative;overflow:hidden;background:#f4ecd8;color:#1d1b16;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(29,27,22,.12),0 26px 50px rgba(0,0,0,.24)}
+.lp-top{display:grid;gap:.35rem;background:#c2410c;color:#fff5e6;padding:1rem 7.4rem 1rem 1.1rem;min-height:6.6rem}
+.lp-cat{font:700 clamp(1.9rem,6vw,2.5rem)/.9 "Familjen Grotesk","Helvetica Neue",Arial,sans-serif;letter-spacing:-.04em}
+.lp-tag{font:600 .6rem/1.35 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;max-width:15rem}
+.lp-disc{position:absolute;top:.4rem;right:-1.7rem;width:7.6rem;height:7.6rem;border-radius:50%;display:grid;place-items:center;background:repeating-radial-gradient(circle,#1d1b16 0 2px,#2a2721 2px 3px);box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.lp-label{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;background:#d9a520;color:#1d1b16;font:700 .44rem/1 var(--f-mono);letter-spacing:.06em;text-align:center}
+.lp.on .lp-disc{animation:spin 1.8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lp-list{list-style:none;margin:0;padding:.35rem .6rem .1rem}
+.lp-c{display:grid;grid-template-columns:2.1rem minmax(0,1fr) auto;grid-template-areas:"n t m" "n d m";column-gap:.6rem;row-gap:.1rem;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(29,27,22,.14);padding:.62rem .45rem;color:inherit;cursor:pointer;font:inherit;border-radius:2px}
+.lp-c b{grid-area:n;font:700 .78rem/1.55 var(--f-mono);color:#c2410c}
+.lp-t{grid-area:t;font:700 1.08rem/1.2 "Familjen Grotesk","Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+.lp-d{grid-area:d;font:400 .78rem/1.35 var(--f-mono);color:#5b5446}
+.lp-m{grid-area:m;align-self:center;font:400 .78rem/1 var(--f-mono);color:#5b5446}
+.lp-c:hover{background:rgba(194,65,12,.08)}
+.lp-c[aria-pressed="true"]{background:#1d1b16;color:#f4ecd8}
+.lp-c[aria-pressed="true"] .lp-d,.lp-c[aria-pressed="true"] .lp-m{color:#d8ccaf}.lp-c[aria-pressed="true"] b{color:#d9a520}
+.lp-keys{display:grid;grid-template-columns:1fr auto;gap:.5rem;padding:.8rem 1.05rem 0}
+.lp-k{font:600 .74rem/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;padding:.85rem .95rem;min-height:2.9rem;border:2px solid #1d1b16;border-radius:3px;background:transparent;color:#1d1b16;cursor:pointer}
+.lp-k[aria-pressed="true"]{background:#c2410c;border-color:#c2410c;color:#fff5e6}
+.lp-k:disabled{opacity:.4;cursor:default}
+.lp-fine{margin:0;padding:.65rem 1.05rem 1rem;font:400 .72rem/1.4 var(--f-mono);color:#5b5446;min-height:2.6rem}
+@media (prefers-reduced-motion:reduce){.lp.on .lp-disc{animation:none}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.6rem/1.05 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.2rem/1.15 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.5rem,3.8vw,2.5rem)/1.1 var(--f-display);text-transform:none;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.3rem/1.15 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(var(--beam),var(--beam)),linear-gradient(var(--gold),var(--gold));background-repeat:no-repeat;background-size:100% 10px,100% 5px;background-position:0 100%,0 calc(100% - 10px);padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Library</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">What library music is</span><span class="td">8 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From silent-film cues to the postwar boom</span><span class="td">9 min</span></a></li><li><a href="/labels/"><span class="tn">03</span><span class="tt">The catalogs: KPM, De Wolfe, Bruton and the rest</span><span class="td">11 min</span></a></li><li><a href="/composers/"><span class="tn">04</span><span class="tt">The composers behind the anonymous records</span><span class="td">9 min</span></a></li><li><a href="/screen/"><span class="tn">05</span><span class="tt">Library music on screen and on air</span><span class="td">11 min</span></a></li><li><a href="/sessions/"><span class="tn">06</span><span class="tt">How the sessions were cut</span><span class="td">9 min</span></a></li><li><a href="/samples/"><span class="tn">07</span><span class="tt">Why hip-hop dug the library</span><span class="td">9 min</span></a></li><li><a href="/diggers/"><span class="tn">08</span><span class="tt">Crate digging, reissues and the collector market</span><span class="td">10 min</span></a></li><li><a href="/money/" aria-current=page class=on><span class="tn">09</span><span class="tt">How the money works</span><span class="td">9 min</span></a></li><li><a href="/today/"><span class="tn">10</span><span class="tt">Production music today</span><span class="td">9 min</span></a></li><li><a href="/libraries/"><span class="tn">DB</span><span class="tt">Libraries</span><span class="td"></span></a></li><li><a href="/records/"><span class="tn">DB</span><span class="tt">Records</span><span class="td"></span></a></li><li><a href="/themes/"><span class="tn">DB</span><span class="tt">Themes</span><span class="td"></span></a></li><li><a href="/sampled/"><span class="tn">DB</span><span class="tt">Sampled</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">09</span> · about 9 min · updated December 2026</p>
+<h1>How the money works</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-does-pre-cleared-mean-in-production-music">What does "pre-cleared" mean in production music?</a></li><li><a href="#what-is-a-needle-drop-fee">What is a needle drop fee?</a></li><li><a href="#how-much-does-production-music-cost-to-license-in-the-uk">How much does production music cost to license in the UK?</a></li><li><a href="#how-do-broadcasters-and-tv-producers-license-library-music-in-bulk">How do broadcasters and TV producers license library music in bulk?</a></li><li><a href="#what-is-a-cue-sheet-and-why-does-it-matter-so-much">What is a cue sheet and why does it matter so much?</a></li><li><a href="#how-are-performance-royalties-split-between-composer-and-library">How are performance royalties split between composer and library?</a></li><li><a href="#what-is-the-difference-between-a-royalty-deal-and-a-buyout">What is the difference between a royalty deal and a buyout?</a></li><li><a href="#what-is-a-direct-license-and-how-is-it-different-from-the-pro-model">What is a direct license, and how is it different from the PRO model?</a></li><li><a href="#why-do-licensed-library-tracks-still-get-youtube-content-id-claims">Why do licensed library tracks still get YouTube Content ID claims?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> A production library owns both the composition and the recording, so one deal clears both the sync and the master, and that convenience is the product. Users pay a sync fee per use (the needle drop) or an annual blanket fee. Broadcasters then pay rights societies, and cue sheets decide which composers and publishers see that money - library owners call that performance income their life-blood.</p>
+<p>This is general information, not legal advice. Contracts vary, and the rate cards change every year.</p>
+<h3 id="what-does-pre-cleared-mean-in-production-music">What does "pre-cleared" mean in production music?<a class="anchor" href="#what-does-pre-cleared-mean-in-production-music" aria-label="Link to this">#</a></h3>
+<p>It means the library controls every right a producer needs, so there is nobody else to ask. A commercial record usually has two owners to chase: a label for the master and a publisher for the song. A production library holds both. The Production Music Association put it plainly in a 2014 filing to the US Copyright Office: its member libraries "own the recording rights and publishing rights," which allows "one-stop" shopping for sync and master rights.<sup class="fn"><a href="#src-153" data-n="153">153</a></sup> Performance rights are the one piece they hand off, licensed mainly through ASCAP or BMI in the US.<sup class="fn"><a href="#src-153" data-n="153">153</a></sup></p>
+<p>The two licenses a user signs for are the sync license, the right to put a composition against picture, usually granted by the publisher, and the master or "dubbing" right to use the sound recording itself.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> In a library both come from the same desk. APRA AMCOS defines production music in exactly those terms: a musical work and a sound recording bundled together for licensed synchronization or dubbing.<sup class="fn"><a href="#src-154" data-n="154">154</a></sup></p>
+<h3 id="what-is-a-needle-drop-fee">What is a needle drop fee?<a class="anchor" href="#what-is-a-needle-drop-fee" aria-label="Link to this">#</a></h3>
+<p>A needle drop is a one-off sync fee for one use of one track. The term is common in the US, and it harks back to vinyl days.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup> The fee is set by the use: how long the cue runs, what kind of production it is in, where it will be seen, and for how long. The alternative is a blanket deal, where a client pays an annual subscription to use anything in a library.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup> Libraries split blanket income among their composers in different ways, so a writer signing up should ask how a given publisher does it.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<h3 id="how-much-does-production-music-cost-to-license-in-the-uk">How much does production music cost to license in the UK?<a class="anchor" href="#how-much-does-production-music-cost-to-license-in-the-uk" aria-label="Link to this">#</a></h3>
+<p>In the UK the prices are public. MCPS, the mechanical side of PRS for Music, publishes a production music rate card each year, and the 2025 card took effect on January 2, 2025, in pounds sterling, before VAT, for productions synchronized in the UK.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> Publishers who license through MCPS accept its standard rates; members can't negotiate them down, while libraries outside the scheme may offer discounts.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<p>A sample of the 2025 figures:<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Use (2025 MCPS card)</th>
+<th>Per 30 seconds</th>
+<th>Per track</th>
+<th>Per production or campaign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linear TV advertising, UK and Ireland</td>
+<td>£1,750</td>
+<td>£2,625</td>
+<td>£4,200 per campaign</td>
+</tr>
+<tr>
+<td>Linear TV advertising, worldwide</td>
+<td>£5,850</td>
+<td>£8,775</td>
+<td>£14,040 per campaign</td>
+</tr>
+<tr>
+<td>Online advertising (not VOD), worldwide</td>
+<td>£750</td>
+<td>£1,500</td>
+<td>£2,500 per campaign</td>
+</tr>
+<tr>
+<td>Online production (not VOD), worldwide</td>
+<td>£70</td>
+<td>£150</td>
+<td>£560 per episode</td>
+</tr>
+<tr>
+<td>Corporate video, intranet only</td>
+<td>£50</td>
+<td>£99</td>
+<td>£250 per production</td>
+</tr>
+<tr>
+<td>Film or game, budget under £150,000</td>
+<td>£20</td>
+<td>£40</td>
+<td>£400 per film</td>
+</tr>
+<tr>
+<td>Film or game, budget £5 million to £10 million</td>
+<td>£600</td>
+<td>£1,200</td>
+<td>£12,000 per film</td>
+</tr>
+</tbody>
+</table>
+<p>Podcasts and audiobooks sit at the cheap end: £12 a track, £25 an episode, or £300 for unlimited tracks across a podcast series.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> Trailers, teasers and promos run from £150 a track for UK radio or cinema use on a film budgeted under £500,000 up to £6,000 a track, or £12,000 a trailer, for worldwide use in all media on a film budgeted over £10 million. Films and games budgeted over £10 million need a quote.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> Pressing a library cue onto a CD or DVD costs £80 a track for under 1,000 copies and £250 for over 100,000.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<p>Prices were lower two decades ago. In 2003 a BMG Production Music executive told Sound on Sound that an in-house corporate video cost about £30 for 30 seconds and a network ad about £2,000 to £3,000.<sup class="fn"><a href="#src-157" data-n="157">157</a></sup></p>
+<h3 id="how-do-broadcasters-and-tv-producers-license-library-music-in-bulk">How do broadcasters and TV producers license library music in bulk?<a class="anchor" href="#how-do-broadcasters-and-tv-producers-license-library-music-in-bulk" aria-label="Link to this">#</a></h3>
+<p>They take annual or series deals instead of paying cue by cue. The MCPS card has a separate tier for independent production companies making shows for broadcasters and streamers, the IPC license, covering all media worldwide: £101 for a single cue, £214 for a track, £788 for a production, £2,000 for an eight-episode series, and annual deals from £2,500, at rates dated April 1, 2024 to March 31, 2025.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> The scheme covers more than 250 production music companies, and licensees are expected to submit finalized cue sheets.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup> Corporate blanket deals and online series deals are available on request.<sup class="fn"><a href="#src-156" data-n="156">156</a></sup></p>
+<p>Broadcasters themselves sit under a second layer. A broadcaster negotiates a blanket license with the collecting societies in its territory for public performance, separate from the sync fee a producer pays the library.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> In the UK, PRS for Music agreed a new blanket license with the BBC in November 2018, covering PRS and MCPS members' music across the BBC's TV, radio and on-demand services, after a dispute that had reached the Copyright Tribunal; the terms are confidential.<sup class="fn"><a href="#src-158" data-n="158">158</a></sup> Germany works a similar way: productions a broadcaster makes or commissions are covered by a general GEMA agreement for broadcasting only, while productions involving third parties must clear sync up front, usually with the publisher.<sup class="fn"><a href="#src-159" data-n="159">159</a></sup> GEMA grants sync itself only when a rightsholder asks it to.<sup class="fn"><a href="#src-159" data-n="159">159</a></sup> The French call the whole field "musique d'illustration," and SACEM collects the broadcast royalties that flow to its composers and publishers.<sup class="fn"><a href="#src-160" data-n="160">160</a></sup></p>
+<h3 id="what-is-a-cue-sheet-and-why-does-it-matter-so-much">What is a cue sheet and why does it matter so much?<a class="anchor" href="#what-is-a-cue-sheet-and-why-does-it-matter-so-much" aria-label="Link to this">#</a></h3>
+<p>A cue sheet is the paperwork that turns airtime into royalties. BMI calls it "an official log of all the music used in a production."<sup class="fn"><a href="#src-161" data-n="161">161</a></sup> The production company files it, listing each cue's title, composer, publisher, society, duration and usage.<sup class="fn"><a href="#src-161" data-n="161">161</a></sup> APRA AMCOS breaks usage into Background, Featured/Visual, Opening and Closing Theme, Logo, Sound Effect, Live Performance and Recap, and says royalty-free music has to be listed too.<sup class="fn"><a href="#src-154" data-n="154">154</a></sup> Where cue sheets are hard to get from production companies or networks, APRA AMCOS will accept authorized, complete versions from its writer and publisher members.<sup class="fn"><a href="#src-154" data-n="154">154</a></sup></p>
+<p>Duration and time slot drive the money. PRS pays broadcast royalties by multiplying a work's total minutes on a service by that service's point value, with one point per minute, and weights TV by time of day: non-peak counts once, low peak twice, high peak three times.<sup class="fn"><a href="#src-162" data-n="162">162</a></sup> Shows that air with no cue sheet go into a file PRS calls FLICS, Films Lacking In Cue Sheets, so members can fill in the missing information.<sup class="fn"><a href="#src-162" data-n="162">162</a></sup></p>
+<p>Library owners have long complained the reporting leaks. The PMA told the Copyright Office in 2014 that weak cue sheet reporting left libraries struggling to confirm they were paid at all.<sup class="fn"><a href="#src-153" data-n="153">153</a></sup> Software is now doing some of the work: in January 2026 APM and Orfium said AI audio recognition had cut cue-sheet time from three hours to 20 minutes.<sup class="fn"><a href="#src-163" data-n="163">163</a></sup></p>
+<h3 id="how-are-performance-royalties-split-between-composer-and-library">How are performance royalties split between composer and library?<a class="anchor" href="#how-are-performance-royalties-split-between-composer-and-library" aria-label="Link to this">#</a></h3>
+<p>Usually half and half. BMI treats each work as a single unit equal to 200%, with writers normally taking 100% and publishers 100%, and a publisher's share can never exceed that half.<sup class="fn"><a href="#src-164" data-n="164">164</a></sup> PRS caps a publisher's share at 50% of the fee for a work written by a PRS or affiliated-society member.<sup class="fn"><a href="#src-162" data-n="162">162</a></sup> Foreign societies collect for works played abroad and send the money home, and BMI deducts an administrative fee from those international royalties, currently 3.6%. It pays out quarterly, in February, May, August and November.<sup class="fn"><a href="#src-164" data-n="164">164</a></sup> The full map of who gets which share is at https://split.cold.fyi/.</p>
+<p>For library owners that performance stream is the foundation. The PMA called performance royalties "so much of the life-blood of music library owners."<sup class="fn"><a href="#src-153" data-n="153">153</a></sup> Sound on Sound's 1997 primer told composers the same thing from the other side: most got a 50/50 split, performing royalties came through PRS membership, and mechanicals were paid by the library.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup> It is slow money. A 2018 installment of the series warned writers to expect about a three-year delay before royalties arrive, with societies paying four times a year and publishers twice.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup></p>
+<h3 id="what-is-the-difference-between-a-royalty-deal-and-a-buyout">What is the difference between a royalty deal and a buyout?<a class="anchor" href="#what-is-the-difference-between-a-royalty-deal-and-a-buyout" aria-label="Link to this">#</a></h3>
+<p>A royalty deal pays the composer a share of every license for the life of the track; a buyout pays once, up front, and that's the end of it. In traditional UK libraries the writer takes a share of sync fees, "often 50 percent," on top of performance income.<sup class="fn"><a href="#src-155" data-n="155">155</a></sup> Some UK publishers have moved the sync split as far as 75% in their own favor, and composer Mark Petrie said some big US libraries buy out the licensing income for "$1000 or more per track."<sup class="fn"><a href="#src-165" data-n="165">165</a></sup> Most library contracts outside the US run in perpetuity, meaning the life of copyright (70 years after the composer's death), while US deals more often run fixed terms of three to five years.<sup class="fn"><a href="#src-165" data-n="165">165</a></sup> Reversion clauses, which return a track to the writer if, for example, it earns nothing within a set time, are something most UK labels won't offer.<sup class="fn"><a href="#src-165" data-n="165">165</a></sup></p>
+<p>Advances, an upfront payment recouped later from royalties, are "less common than they were."<sup class="fn"><a href="#src-155" data-n="155">155</a></sup> Back in 2003 BMG Production Music described paying composers a small upfront sum toward production costs that it did not recoup, then splitting publishing and royalties 50/50.<sup class="fn"><a href="#src-157" data-n="157">157</a></sup></p>
+<p>Exclusivity is the other fork. An exclusive library takes a track for itself alone; a non-exclusive one lets the writer place the same music elsewhere, often under new titles.<sup class="fn"><a href="#src-165" data-n="165">165</a></sup> That retitling clashes with automatic tune-recognition software, and Audio Network co-founder Andrew Sunnucks told Sound on Sound he knew of broadcasters that had banned non-exclusive libraries. Petrie's version: "clients are getting wind that it's messy legally to work with retitled music."<sup class="fn"><a href="#src-165" data-n="165">165</a></sup></p>
+<p>Commissioned screen composers face a related squeeze. A European Composer and Songwriter Alliance report, covered by CMU in January 2025, described commissioning contracts that take the rights, in some cases all of them, in perpetuity, cutting composers off from royalties that would flow through collective licensing. US-style work-for-hire has spread to continental Europe as US-based digital platforms have come to dominate there.<sup class="fn"><a href="#src-166" data-n="166">166</a></sup></p>
+<h3 id="what-is-a-direct-license-and-how-is-it-different-from-the-pro-model">What is a direct license, and how is it different from the PRO model?<a class="anchor" href="#what-is-a-direct-license-and-how-is-it-different-from-the-pro-model" aria-label="Link to this">#</a></h3>
+<p>A direct license sells every right in one fee, including performance, so nothing goes through a rights society. Epidemic Sound runs on this model. It licenses "All rights included" on a worldwide royalty-free basis from a catalog it describes as "exclusively owned," and it works only with artists "unaffiliated with collecting societies."<sup class="fn"><a href="#src-167" data-n="167">167</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-168" data-n="168">168</a></sup> Its artists get a fixed fee that Epidemic put at $2,000 to $8,000 per track as of early 2026, not recouped, plus half of what the company collects from streaming platforms.<sup class="fn"><a href="#src-168" data-n="168">168</a></sup> The 2024 range was $1,500 to $8,000, with the floor rising to $1,775, and the 50-50 streaming split has been in place since 2015.<sup class="fn"><a href="#src-169" data-n="169">169</a></sup> From its start in 2009, Epidemic took music only from composers outside societies such as PRS.<sup class="fn"><a href="#src-165" data-n="165">165</a></sup></p>
+<p>Traditional libraries have resisted being pushed that way. The PMA's 2014 filing backed direct licensing as an option but opposed having it imposed by stopping libraries from granting partial rights to their societies, and it noted that newer companies were selling "Performance-free" music.<sup class="fn"><a href="#src-153" data-n="153">153</a></sup> Audio Network's licensing glossary files buyout music and royalty-free music under one heading, and says Audio Network itself does not offer royalty-free music.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<h3 id="why-do-licensed-library-tracks-still-get-youtube-content-id-claims">Why do licensed library tracks still get YouTube Content ID claims?<a class="anchor" href="#why-do-licensed-library-tracks-still-get-youtube-content-id-claims" aria-label="Link to this">#</a></h3>
+<p>Because Content ID matches audio, not paperwork. A claim is generated automatically when an upload matches material in YouTube's Content ID system, and the owner can then block the video, monetize it, or track its views.<sup class="fn"><a href="#src-170" data-n="170">170</a></sup> Claims are not strikes, and someone holding the rights can dispute one, but "YouTube doesn't mediate copyright disputes."<sup class="fn"><a href="#src-170" data-n="170">170</a></sup> One stock library's help desk lists the usual causes: a composer sold the same track to several parties and one registered it wrongly, the composer or an agent registered it wrongly, or a claimant mistakenly believes it is the only owner, and Content ID can't see that the uploader holds a license.<sup class="fn"><a href="#src-171" data-n="171">171</a></sup> Direct-license services sell avoiding claims as a feature, and Orfium describes its Synctracker tool as auto-clearing licensed tracks on YouTube.<sup class="fn"><a href="#src-167" data-n="167">167</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-163" data-n="163">163</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>What is a needle drop fee?</dt><dd>A one-off sync fee to use one library track in one production. The price depends on the length of the cue, the kind of production and where it will be shown.</dd><dt>How much does it cost to license production music in the UK?</dt><dd>MCPS publishes the rates. On the 2025 card a worldwide online production paid £70 per 30 seconds, and a UK TV ad paid £1,750 per 30 seconds.</dd><dt>What is a cue sheet?</dt><dd>The official log of every piece of music in a film, show or game, filed by the production company. Rights societies use it to pay composers and publishers.</dd><dt>Do production music composers get royalties?</dt><dd>In the traditional model, yes: they usually get half of performance royalties and often half of sync fees. Buyout and direct-license services pay a flat fee instead, sometimes with a streaming share.</dd><dt>Why did my licensed track get a Content ID claim?</dt><dd>Content ID matches audio, not licenses, so a track registered by its owner or registered by mistake can trigger a claim. Claims are not strikes and can be disputed if you hold the rights.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=library.cold.fyi%20-%20money">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/diggers/"><span>Previous</span>Crate digging, reissues and the collector market</a><a class="nx" href="/today/"><span>Next</span>Production music today</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-5" value="5"><a href="https://blog.audionetwork.com/the-edit/music/music-glossary/" rel="noopener" target="_blank">Audio Network: Audio Network&#x27;s Music Licensing Glossary</a></li><li id="src-121" value="121"><a href="https://www.soundonsound.com/people/all-about-library-music" rel="noopener" target="_blank">Sound On Sound: All About Library Music (Nigel Beaham-Powell, February 1997)</a></li><li id="src-153" value="153"><a href="https://www.copyright.gov/policy/musiclicensingstudy/comments/Docket2014_3/extension_comments/Production_Music_Association_PMA.pdf" rel="noopener" target="_blank">US Copyright Office: Production Music Association comments, Music Licensing Study (2014)</a></li><li id="src-154" value="154"><a href="https://www.apraamcos.com.au/music-creators/member-resources/guides/cue-sheets" rel="noopener" target="_blank">APRA AMCOS: Cue Sheets</a></li><li id="src-155" value="155"><a href="https://www.soundonsound.com/music-business/all-about-library-music-part-10" rel="noopener" target="_blank">Sound on Sound: All About Library Music, Part 10</a></li><li id="src-156" value="156"><a href="https://prsformusic.com/-/media/files/production-music-rate-card-2025" rel="noopener" target="_blank">PRS for Music: MCPS Production Music 2025 Rate Card</a></li><li id="src-157" value="157"><a href="https://www.soundonsound.com/people/tim-geraghty-bmg-production-music" rel="noopener" target="_blank">Sound on Sound: Tim Geraghty, BMG Production Music</a></li><li id="src-158" value="158"><a href="https://www.musicweek.com:443/publishing/read/this-is-an-important-deal-prs-for-music-seals-new-bbc-blanket-licence-agreement/074314" rel="noopener" target="_blank">Music Week: PRS for Music seals new BBC blanket licence agreement</a></li><li id="src-159" value="159"><a href="https://www.gema.de/en/av-productions" rel="noopener" target="_blank">GEMA: How to use music in films, series and commercials</a></li><li id="src-160" value="160"><a href="https://en.cezamemusic.com/blog/?p=10895" rel="noopener" target="_blank">Cezame Music Agency: What is Production Music?</a></li><li id="src-161" value="161"><a href="https://www.bmi.com/creators/detail/what_is_a_cue_sheet" rel="noopener" target="_blank">BMI: What is a Cue Sheet?</a></li><li id="src-162" value="162"><a href="https://www.prsformusic.com/-/media/files/prs-for-music/royalties/prs-distribution-policy-guide" rel="noopener" target="_blank">PRS for Music: PRS Distribution Policy</a></li><li id="src-163" value="163"><a href="https://www.musicweek.com/public_html/index.php/digital/read/orfium-and-apm-ceos-how-assistive-ai-is-powering-the-next-era-of-production-music/093306" rel="noopener" target="_blank">Music Week: Orfium and APM CEOs: How assistive AI is powering the next era of production music</a></li><li id="src-164" value="164"><a href="https://www.bmi.com/creators/royalty/general_information" rel="noopener" target="_blank">BMI: General Royalty Information</a></li><li id="src-165" value="165"><a href="https://www.soundonsound.com/music-business/all-about-library-music-part-2" rel="noopener" target="_blank">Sound on Sound: All About Library Music, Part 2</a></li><li id="src-166" value="166"><a href="https://completemusicupdate.com/composers-negotiating-in-the-dark-for-meagre-royalties-from-tv-and-movie-says-new-ecsa-report/" rel="noopener" target="_blank">CMU: Composers negotiating in the dark for meagre royalties from TV and movie, says new ECSA report</a></li><li id="src-167" value="167"><a href="https://epidemicsound.com/our-license-model" rel="noopener" target="_blank">Epidemic Sound: Our license model</a></li><li id="src-168" value="168"><a href="https://corporate.epidemicsound.com/about-us/how-we-work-with-artists" rel="noopener" target="_blank">Epidemic Sound: How we work with artists</a></li><li id="src-169" value="169"><a href="https://www.musicbusinessworldwide.com/epidemic-sounds-revenues-jumped-29-to-181-6m-in-2024-as-ebitda-soared-150-yoy-to-13-9m" rel="noopener" target="_blank">Music Business Worldwide: Epidemic Sound&#x27;s revenues jumped 29% to $181.6m in 2024</a></li><li id="src-170" value="170"><a href="https://support.google.com/youtube/answer/6013276?hl=en" rel="noopener" target="_blank">YouTube Help: Learn about Content ID claims</a></li><li id="src-171" value="171"><a href="https://help.storyblocks.com/en/articles/5336326-why-am-i-receiving-copyright-claims-isn-t-the-content-from-storyblocks-royalty-free" rel="noopener" target="_blank">Storyblocks Help: Why am I receiving copyright claims? Isn&#x27;t the content from Storyblocks royalty free?</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://hold.cold.fyi/">The Hold</a> <span>- how hold music works</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, label, rights body or brand named here. General information, not legal advice. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 201 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=library.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("library-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["li", "#libraries"], ["re", "#records"], ["th", "#themes"], ["sa", "#sampled"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the library sleeve: six original cues; tap one to hear it, "Loop the break" drops everything but the drums */
+  var lp = $("lp");
+  if (lp) {
+    var cbtn = [].slice.call(lp.querySelectorAll(".lp-c")), brk = $("lp-break"), stp = $("lp-stop"), fine = $("lp-fine"), now = $("lp-now");
+    var CUES = [
+      {n: "A1", t: "Steel Town", bpm: 100, root: 55, k: "x..x..x.x..x..x.", s: "....x.......x...", h: "x.xxx.xxx.xxx.xx",
+       b: "0 . 0 . 0 . 3 . 5 . 5 . 3 . 0 . 0 . 0 . 7 . 5 . 3 . . . 3 . 2 .", l: "12 . . . . . . . 10 . . . . . . . 12 . . . . . . . 15 . . . 14 . . .", lt: "square", lv: .05},
+      {n: "A2", t: "Tea at Four", bpm: 88, root: 65.41, k: "x.......x.......", s: "................", h: "..x...x...x...x.",
+       b: "0 . . . 7 . . . 5 . . . 7 . . . 0 . . . 7 . . . 9 . . . 7 . . .", l: "24 . 26 . 28 . 31 . 28 . 26 . 24 . . . 28 . 26 . 24 . 21 . 19 . 21 . 24 . . .", lt: "triangle", lv: .12},
+      {n: "A3", t: "Night Desk", bpm: 76, root: 55, k: "x.........x.....", s: "........x.......", h: "x...x...x...x...",
+       b: "0 . . . . . . . 1 . . . . . . . 0 . . . . . . . -2 . . . . . . .", l: "15 . . . 14 . . . 12 . . . 11 . . . 15 . . . 17 . . . 18 . . . . . . .", lt: "sine", lv: .14},
+      {n: "B1", t: "Go Kart", bpm: 132, root: 61.74, k: "x...x...x...x...", s: "....x.......x.x.", h: "xxxxxxxxxxxxxxxx",
+       b: "0 0 12 0 0 12 0 12 5 5 17 5 7 7 19 7 0 0 12 0 0 12 0 12 5 5 17 5 7 . 7 .", l: "12 . 16 . 19 . 24 . 19 . 16 . 19 . . . 17 . 21 . 24 . 29 . 24 . 21 . 19 . . .", lt: "square", lv: .045},
+      {n: "B2", t: "Glass Atrium", bpm: 96, root: 58.27, k: "x.....x...x.....", s: "....x.......x...", h: ".x.x.x.x.x.x.x.x",
+       b: "0 . . 0 . . 7 . 5 . . 5 . . 3 . 0 . . 0 . . 7 . 8 . . 8 . . 7 .", l: "12 19 24 19 12 19 24 19 10 17 22 17 10 17 22 17 12 19 24 19 12 19 24 19 8 15 20 15 7 14 19 14", lt: "sine", lv: .09},
+      {n: "B3", t: "Breaker", bpm: 94, root: 55, k: "x.x.......xx....", s: "....x..x.x..x..x", h: "x.x.x.x.x.x.x.x.",
+       b: "0 . . 0 . . 10 . 0 . . . 7 . 10 . 0 . . 0 . . 10 . 12 . . 10 . 7 5 .", l: ". . . . . . . . . . . . . . . . . . . . . . . . . . . . 15 . 12 .", lt: "square", lv: .045}
+    ];
+    CUES.forEach(function (q) { q.B = q.b.split(" "); q.L = q.l.split(" "); });
+    var ac = null, out = null, bus = null, noise = null, cur = -1, step = 0, next = 0, timer = null, breakOnly = false;
+    function ctx() {
+      if (ac) return;
+      ac = new (window.AudioContext || window.webkitAudioContext)();
+      out = ac.createGain(); out.gain.value = .55; out.connect(ac.destination);
+      noise = ac.createBuffer(1, ac.sampleRate * .4, ac.sampleRate);
+      var d = noise.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    }
+    function env(node, t, v, dur) { var g = ac.createGain(); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0008, t + dur); node.connect(g); g.connect(bus); return g; }
+    function kick(t) { var o = ac.createOscillator(); o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(42, t + .14); env(o, t, .9, .32); o.start(t); o.stop(t + .35); }
+    function hit(t, f, v, d) { var n = ac.createBufferSource(); n.buffer = noise; var h = ac.createBiquadFilter(); h.type = "highpass"; h.frequency.value = f; n.connect(h); env(h, t, v, d); n.start(t); n.stop(t + d + .02); }
+    function snare(t) { hit(t, 1400, .45, .16); var o = ac.createOscillator(); o.type = "triangle"; o.frequency.value = 190; env(o, t, .25, .1); o.start(t); o.stop(t + .12); }
+    function tone(t, f, type, v, d) { var o = ac.createOscillator(); o.type = type; o.frequency.value = f; var g = ac.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .012); g.gain.exponentialRampToValueAtTime(.0008, t + d); o.connect(g); g.connect(bus); o.start(t); o.stop(t + d + .03); }
+    function play(q, t, i) {
+      var j = i % 16;
+      if (q.k[j] === "x") kick(t);
+      if (q.s[j] === "x") snare(t);
+      if (q.h[j] === "x") hit(t, 7500, .12, .045);
+      if (breakOnly) return;
+      var sd = 60 / q.bpm / 4, b = q.B[i % q.B.length], l = q.L[i % q.L.length];
+      if (b && b !== ".") tone(t, q.root * Math.pow(2, +b / 12), "triangle", .32, sd * 1.7);
+      if (l && l !== ".") tone(t, q.root * 2 * Math.pow(2, +l / 12), q.lt, q.lv, sd * (q.lt === "square" ? 1.3 : 2.6));
+    }
+    function sched() {
+      if (cur < 0 || !bus) return;
+      var q = CUES[cur], sd = 60 / q.bpm / 4;
+      if (next < ac.currentTime + .03) next = ac.currentTime + .05;
+      while (next < ac.currentTime + .14) { play(q, next, step); step = (step + 1) % 32; next += sd; }
+      timer = setTimeout(sched, 25);
+    }
+    function label() {
+      if (cur < 0) { fine.textContent = "Original cues. Tap one to listen."; now.textContent = "LIB 028"; return; }
+      var q = CUES[cur];
+      now.textContent = q.n;
+      fine.textContent = breakOnly ? "The break: drums only, two bars on loop." : "Now playing " + q.n + " " + q.t + " - " + q.bpm + " BPM";
+    }
+    function stop() {
+      clearTimeout(timer); timer = null;
+      if (bus) { var old = bus; try { old.gain.setTargetAtTime(0, ac.currentTime, .03); } catch (e) {} setTimeout(function () { try { old.disconnect(); } catch (e) {} }, 200); }
+      bus = null; cur = -1; lp.classList.remove("on");
+      cbtn.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+      label();
+    }
+    function start(k) {
+      try { ctx(); if (ac.state === "suspended") ac.resume(); } catch (e) { return; }
+      clearTimeout(timer);
+      if (bus) { var old = bus; old.gain.setTargetAtTime(0, ac.currentTime, .02); setTimeout(function () { try { old.disconnect(); } catch (e) {} }, 150); }
+      bus = ac.createGain(); bus.connect(out);
+      cur = k; step = 0; next = 0; lp.classList.add("on");
+      cbtn.forEach(function (b, n) { b.setAttribute("aria-pressed", n === k ? "true" : "false"); });
+      label(); sched();
+    }
+    cbtn.forEach(function (b, n) { b.addEventListener("click", function () { if (cur === n) stop(); else start(n); }); });
+    brk.addEventListener("click", function () {
+      breakOnly = !breakOnly; brk.setAttribute("aria-pressed", breakOnly ? "true" : "false");
+      if (cur < 0) start(5); else { step = step - (step % 16); label(); }
+    });
+    stp.addEventListener("click", stop);
+    document.addEventListener("visibilitychange", function () { if (document.hidden && cur >= 0) stop(); });
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

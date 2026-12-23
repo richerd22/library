@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What was library music first written for?",
+  "options": [
+   "Radio dramas",
+   "Silent films",
+   "Newsreels",
+   "Department stores"
+  ],
+  "answer": 1,
+  "why": "De Wolfe started in London in 1909 with original music for silent cinema.",
+  "section": "history"
+ },
+ {
+  "q": "What does KPM stand for?",
+  "options": [
+   "Kensington Production Music",
+   "Keith Prowse Maurice",
+   "King's Park Media",
+   "Key Point Music"
+  ],
+  "answer": 1,
+  "why": "Keith Prowse and Peter Maurice merged in 1959.",
+  "section": "history"
+ },
+ {
+  "q": "Why could you not buy most library LPs in a shop?",
+  "options": [
+   "They were banned",
+   "They went only to broadcasters and production houses",
+   "They were only on tape",
+   "They cost too much to press"
+  ],
+  "answer": 1,
+  "why": "The records were sent to the trade for licensing, never put on sale.",
+  "section": "basics"
+ },
+ {
+  "q": "What color are the KPM 1000 Series sleeves known for?",
+  "options": [
+   "Olive green",
+   "Bright orange",
+   "Plain white",
+   "Royal blue"
+  ],
+  "answer": 0,
+  "why": "Collectors nicknamed them \"Greensleeves.\"",
+  "section": "labels"
+ },
+ {
+  "q": "Which library cue opens Monday Night Football?",
+  "options": [
+   "\"Sweet Victory\"",
+   "\"Heavy Action\"",
+   "\"The Champ\"",
+   "\"Devil's Gallop\""
+  ],
+  "answer": 1,
+  "why": "A KPM cue by Johnny Pearson, now in the APM catalog.",
+  "section": "screen"
+ },
+ {
+  "q": "About how many tracks did a London library session produce?",
+  "options": [
+   "One",
+   "About six",
+   "About 20",
+   "About 50"
+  ],
+  "answer": 1,
+  "why": "Players sight-read about six cues in a session of roughly three and a half hours.",
+  "section": "sessions"
+ },
+ {
+  "q": "Why was so much British library music recorded in Germany, France and the Low Countries?",
+  "options": [
+   "Cheaper tape",
+   "A Musicians' Union embargo at home",
+   "Better studios",
+   "Tax rules on vinyl"
+  ],
+  "answer": 1,
+  "why": "The union's embargo ran from 1965 to 1978.",
+  "section": "sessions"
+ },
+ {
+  "q": "Why can a library sample be easier to clear than a pop sample?",
+  "options": [
+   "Library music has no copyright",
+   "The library usually owns both the song and the recording",
+   "Libraries never charge",
+   "Samples under 10 seconds are free"
+  ],
+  "answer": 1,
+  "why": "One owner can mean one deal instead of two.",
+  "section": "samples"
+ },
+ {
+  "q": "What did Soho production houses do with their library vinyl once CDs arrived?",
+  "options": [
+   "Melted it down",
+   "Threw it out onto the streets",
+   "Donated it to museums",
+   "Locked it in vaults"
+  ],
+  "answer": 1,
+  "why": "That is how much of it reached diggers and dealers.",
+  "section": "diggers"
+ },
+ {
+  "q": "What decides which composers get paid when a library track airs?",
+  "options": [
+   "The cue sheet",
+   "The sleeve notes",
+   "The catalog number",
+   "The session log"
+  ],
+  "answer": 0,
+  "why": "Broadcasters pay rights societies, and cue sheets say whose music was used.",
+  "section": "money"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is a needle drop fee?",
+  "a": "A one-off sync fee to use one library track in one production. The price depends on the length of the cue, the kind of production and where it will be shown.",
+  "section": "money"
+ },
+ {
+  "q": "How much does it cost to license production music in the UK?",
+  "a": "MCPS publishes the rates. On the 2025 card a worldwide online production paid £70 per 30 seconds, and a UK TV ad paid £1,750 per 30 seconds.",
+  "section": "money"
+ },
+ {
+  "q": "What is a cue sheet?",
+  "a": "The official log of every piece of music in a film, show or game, filed by the production company. Rights societies use it to pay composers and publishers.",
+  "section": "money"
+ },
+ {
+  "q": "Do production music composers get royalties?",
+  "a": "In the traditional model, yes: they usually get half of performance royalties and often half of sync fees. Buyout and direct-license services pay a flat fee instead, sometimes with a streaming share.",
+  "section": "money"
+ },
+ {
+  "q": "Why did my licensed track get a Content ID claim?",
+  "a": "Content ID matches audio, not licenses, so a track registered by its owner or registered by mistake can trigger a claim. Claims are not strikes and can be disputed if you hold the rights.",
+  "section": "money"
+ },
+ {
+  "q": "Who owns APM Music?",
+  "a": "APM is jointly owned by Sony Music Publishing and Universal Music Publishing Group.",
+  "section": "today"
+ },
+ {
+  "q": "How big is the production music industry?",
+  "a": "The Production Music Association estimated it in 2017 at no less than $500 million a year in the US and well over $1 billion worldwide.",
+  "section": "today"
+ },
+ {
+  "q": "Does Spotify use fake artists?",
+  "a": "Spotify denies creating fake artists. Reporting since 2017, including Harper's in 2025, says it places flat-fee stock music by pseudonymous acts on mood playlists.",
+  "section": "today"
+ }
+]

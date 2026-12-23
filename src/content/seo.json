@@ -1,0 +1,80 @@
+{
+ "title": "The Library: how library music works - KPM, De Wolfe, the composers, TV themes, the sessions, the samples and the money",
+ "description": "An independent, cited field guide to production music, or library music: De Wolfe and the silent-film cue, KPM and the great catalogs, the composers behind the anonymous records, the TV themes they gave us, how the sessions were cut, why hip-hop sampled them, the collectors and reissues, and how licensing and royalties work today.",
+ "paths": [
+  {
+   "who": "Makes beats",
+   "title": "The break",
+   "blurb": "Why producers dug these records, who wrote them, and who you call to clear one.",
+   "slugs": [
+    "samples",
+    "composers",
+    "money"
+   ]
+  },
+  {
+   "who": "Digs for records",
+   "title": "The crates",
+   "blurb": "The catalogs, the sleeves and what the originals sell for.",
+   "slugs": [
+    "labels",
+    "diggers",
+    "composers"
+   ]
+  },
+  {
+   "who": "Loves old TV",
+   "title": "The themes",
+   "blurb": "The cues that opened sports shows, news and cartoons, and how they were made.",
+   "slugs": [
+    "screen",
+    "sessions",
+    "history"
+   ]
+  },
+  {
+   "who": "Licenses music for a living",
+   "title": "The paperwork",
+   "blurb": "Needle drops, blanket deals, cue sheets and who owns the libraries now.",
+   "slugs": [
+    "money",
+    "today",
+    "basics"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is library music?",
+   "a": "Music written and recorded in advance, then licensed to films, TV, radio, ads and games. For most of the 20th century it came on records sent to the trade and never sold in shops."
+  },
+  {
+   "q": "Is library music the same as production music?",
+   "a": "Yes, the names are interchangeable. Production music is the word on rights-society and catalog paperwork, library music is the collectors' word, and mood music is an older name, often used as a label brand."
+  },
+  {
+   "q": "What is the oldest music library?",
+   "a": "De Wolfe traces itself to 1909, when Meyer de Wolfe started a London library of original music for silent films. It began making recordings in 1927."
+  },
+  {
+   "q": "What does KPM stand for?",
+   "a": "Keith Prowse Maurice. The KP Library started in 1956, and the name came from a 1959 merger of Keith Prowse and Peter Maurice, though some accounts date KPM to 1960."
+  },
+  {
+   "q": "Is the Monday Night Football theme library music?",
+   "a": "Yes. \"Heavy Action\" is a KPM cue by the British pianist Johnny Pearson, now in the APM catalog. Accounts differ on when ABC first used it."
+  },
+  {
+   "q": "Why did hip-hop producers sample library records?",
+   "a": "The records were obscure, cheap by the 1990s and made by top session players, and because a library usually owns both the song and the recording, clearing a sample can be one deal instead of two."
+  },
+  {
+   "q": "What is a needle drop fee?",
+   "a": "A fee for each use of a production music track in a production. The alternative is a blanket license that covers a catalog for a period."
+  },
+  {
+   "q": "Why were British library records made abroad?",
+   "a": "A Musicians' Union embargo from 1965 to 1978 kept many library sessions out of British studios, so much of the recording moved to Munich, Stuttgart, Paris, Amsterdam and Brussels."
+  }
+ ]
+}
