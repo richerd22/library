@@ -281,6 +281,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -431,7 +432,7 @@ def hub():
 <p class="dek">Music made to be licensed, never sold in shops. Where library music came from, the catalogs and the composers behind them, the themes it gave TV and radio, how the sessions were cut, why hip-hop dug these records for breaks, the collectors who chase them, and how the money works now.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/samples/">The samples</a><a href="/records/">The records</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
