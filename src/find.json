@@ -1,0 +1,97 @@
+{
+ "name": "The Library",
+ "titles": {
+  "basics": "What library music is: production, stock and mood music",
+  "composers": "Library music composers: Hawkshaw, Mansfield, Derbyshire",
+  "diggers": "Collecting library music records, and what they sell for",
+  "history": "The history of library music, from silent film to KPM",
+  "labels": "Library music labels: KPM, De Wolfe, Bruton and more",
+  "money": "How production music licensing and royalties work",
+  "samples": "Why hip-hop producers sampled library music",
+  "screen": "TV themes that were library music",
+  "sessions": "How library music was recorded",
+  "today": "Production music today: who owns it, trailers, YouTube, AI"
+ },
+ "noticed": [
+  [
+   "I know this from SpongeBob",
+   "/screen/#did-spongebob-squarepants-use-library-music"
+  ],
+  [
+   "The football theme wasn't written for football",
+   "/screen/#what-is-the-monday-night-football-theme-and-is-it-library-music"
+  ],
+  [
+   "The record has no artist on it",
+   "/composers/#why-did-library-composers-use-so-many-pseudonyms"
+  ],
+  [
+   "Every sleeve is green",
+   "/labels/#what-is-the-kpm-1000-series-and-why-are-the-sleeves-green"
+  ],
+  [
+   "The beat came off a record made for TV",
+   "/samples/#which-famous-songs-sample-library-music"
+  ],
+  [
+   "I bought the track and got a strike",
+   "/money/#why-do-licensed-library-tracks-still-get-youtube-content-id-claims"
+  ],
+  [
+   "Never sold in a shop",
+   "/basics/#why-were-library-records-never-sold-in-shops"
+  ],
+  [
+   "The trailer music goes BWAAA",
+   "/today/#is-movie-trailer-music-production-music"
+  ],
+  [
+   "Who is this artist on my playlist?",
+   "/today/#does-spotify-fill-playlists-with-fake-artists"
+  ],
+  [
+   "The zombies have a stock soundtrack",
+   "/screen/#where-did-the-music-in-night-of-the-living-dead-come-from"
+  ],
+  [
+   "Monty Python didn't write it",
+   "/screen/#is-the-monty-python-music-library-music"
+  ],
+  [
+   "Who's actually playing on this?",
+   "/sessions/#who-played-on-library-music-sessions"
+  ]
+ ],
+ "headings": {
+  "diggers": {
+   "which-books-and-films-tell-the-story": "Which books and films tell the story of library music?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "samples": [
+   {
+    "at": "why-did-hip-hop-producers-start-sampling-library-music",
+    "name": "The Flip",
+    "url": "https://flip.cold.fyi/making-a-flip/#what-is-library-music",
+    "text": "What is library music?"
+   }
+  ],
+  "money": [
+   {
+    "at": "how-much-does-production-music-cost-to-license-in-the-uk",
+    "name": "The Split",
+    "url": "https://split.cold.fyi/sync/#how-much-does-a-song-get-paid-for-being-in-a-show-or-ad",
+    "text": "How much does a song get paid for being in a show or ad?"
+   }
+  ],
+  "screen": [
+   {
+    "at": "what-music-was-played-on-the-bbc-test-card",
+    "name": "The Test Card",
+    "url": "https://testcard.cold.fyi/music/#who-was-playing-on-the-test-card",
+    "text": "Who was playing on the test card?"
+   }
+  ]
+ }
+}
